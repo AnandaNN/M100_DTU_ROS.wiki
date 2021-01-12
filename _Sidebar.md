@@ -8,7 +8,7 @@
 
 [Wall touch](How-Wall-Touch)
 
-[Simulation](Simulatio)
+[Simulation](Simulation)
 
 ### Package descriptions
 
