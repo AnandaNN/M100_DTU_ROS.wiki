@@ -1,10 +1,10 @@
 # Autonomous Controller (dtu_controller)
 ***
 
-### `ContactController (.cpp)
+### ContactController (.cpp)
 
-### `Position control`
+### Position control
 
-### `Wall estimation (RANSAC)
+### Wall estimation (RANSAC)
 
-### `Missions`
+### Missions
