@@ -12,9 +12,18 @@ When disengaging the controller will set the reference to 0 degrees to make the 
 
 If contact is lost (switch not pressed) the controller will pitch forward to regain contact for up to 1 second. If contact is not made within 1 second the controller stops and status is changed to reflect this.
 
+### Wall estimation (RANSAC)
+**`wallPositionEstimation.py`**
+
+The wall estimation done to have autonomous flight is used to estimate the perpendicular distance to the wall and the horizontal angle to the wall. To do this a laser scanner is used to get polar distance measurements. To calculate the desired distance and angle we use ransac to estimate lines in the dataset. Then from a basic assumption that we are facing a plane the line that is closest to perpendicular is chosen.
+
+Before the lines are estimated the data is transformed to account for the rotation of the drone (roll and pitch).
+
+With the line estimated the line the intersection point between that line and the drone can be calculated and the distance and angle can be found.
+
+With this calculated the transformation from wall to laserscanner and to drone center is found and published and can be view in RViz.
+
+The loop runs at 40Hz (like the laserscanner)
+
 ### Position control
 Position control is handled by simple PID controllers on X, Y, Z and yaw. It uses the DJI control value topic that accepts X and Y displacements, Z-velocity and Yaw-rate.
-
-### Wall estimation (RANSAC)
-
-### Missions
