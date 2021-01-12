@@ -12,4 +12,4 @@ To get all the required software and packages please look at the installation an
 
 [GUI View](https://www.youtube.com/watch?v=roeMf-adye4)
 
-[Gazebo M100 simulation](https://www.youtube.com/watch?v=fypIVgtoLLc&t=48s)
+[Gazebo M100 simulation](https://www.youtube.com/watch?v=fypIVgtoLLc)
