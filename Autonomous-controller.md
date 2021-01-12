@@ -2,6 +2,7 @@
 ***
 
 ### ContactController (.cpp)
+The contact controller 
 
 ### Position control
 
