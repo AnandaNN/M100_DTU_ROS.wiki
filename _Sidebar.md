@@ -6,7 +6,7 @@
 
 ### How to use
 
-[Wall touch](How-Wall-Touch)
+[Wall touch](Wall-Touch)
 
 [Simulation](Simulation)
 
